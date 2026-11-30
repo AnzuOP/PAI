@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -9,86 +10,72 @@
         android:orientation="vertical"
         android:padding="24dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginBottom="24dp"
-            android:text="Losowanie kostek"
-            android:textSize="28sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Liczba kostek:"
-            android:textSize="18sp" />
-
         <EditText
-            android:id="@+id/editTextLiczbaKostek"
+            android:id="@+id/editText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:ems="10"
-            android:hint="Podaj liczbę kostek"
-            android:inputType="number"
-            android:text="5" />
+            android:hint=""
+            android:inputType="text" />
 
         <Button
-            android:id="@+id/buttonLosuj"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="LOSUJ" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="Wylosowane kostki:"
-            android:textSize="20sp"
-            android:textStyle="bold" />
-
-        <GridLayout
-            android:id="@+id/gridKostki"
+            android:id="@+id/buttonZmienTekst"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
-            android:alignmentMode="alignMargins"
-            android:columnCount="1"
-            android:gravity="center"
-            android:useDefaultMargins="true" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="Wyniki:"
-            android:textSize="28sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/textViewWyniki"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:gravity="center"
-            android:padding="10dp"
-            android:text="Wyniki pojawią się tutaj"
-            android:textSize="20sp" />
+            android:text="Zmień tekst"
+            android:backgroundTint="#7956B5" />
 
         <Button
-            android:id="@+id/buttonRosnaco"
+            android:id="@+id/buttonZmienKolor"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:text="SORTUJ ROSNĄCO" />
+            android:layout_marginTop="8dp"
+            android:text="Zmień kolor tekstu"
+            android:backgroundTint="#7956B5" />
 
         <Button
-            android:id="@+id/buttonMalejaco"
+            android:id="@+id/buttonZmienTlo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:text="SORTUJ MALEJĄCO" />
+            android:layout_marginTop="8dp"
+            android:text="Zmień tło"
+            android:backgroundTint="#7956B5" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tryb nocny"
+                android:textSize="16sp" />
+
+            <Switch
+                android:id="@+id/switchTrybNocny"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textViewPrzezroczystosc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Przezroczystość tekstu 100%"
+            android:textSize="14sp" />
+
+        <SeekBar
+            android:id="@+id/seekBarPrzezroczystosc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="100" />
 
     </LinearLayout>
 </ScrollView>
