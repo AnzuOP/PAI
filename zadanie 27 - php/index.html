@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="n">
+    <button onclick="generuj()">Generuj</button>
+    <div id = "tabela">
+
+    </div>
+    <script>
+        function generuj(){
+            let n = document.getElementById("n").value;
+            let tabela = document.getElementById("tabela")
+            if(n < 1 || n > 10){
+                tabela.textContent = "Podaj liczbę od 1 do 10";
+                return;
+            }
+            for(let i = 1; i <= n; i++){
+                let tr = document.createElement("tr");
+                for (let j = 1; j <= n; j++){
+                    let td = document.createElement("td");
+                    td.textContent = i * j;
+
+                    if (i==j){
+                        td.style.backgroundColor = "LightBlue";
+                    }
+                    tr.appendChild(td);
+                }
+                tabela.appendChild(tr);
+            }
+
+        }
+    </script>
+</body>
+</html>

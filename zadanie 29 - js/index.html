@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="zadanie">
+    <button onclick="dodaj()">Dodaj zadanie</button>
+    <ul id="zadania">
+
+    </ul>
+
+    <script>
+        function dodaj(){
+            let pole = document.getElementById("zadanie");
+            let tekst = pole.value.trim();
+            if(tekst == ""){
+                return;
+            }
+            let lista = document.getElementById("zadania");
+            let element = document.createElement("li");
+            let usun = document.createElement("button");
+            usun.textContent = "Usuń";
+
+            usun.onclick = function() {
+                element.remove();
+                usun.remove();
+            };
+
+            element.addEventListener('click', function() {
+                if (this.style.textDecoration === 'line-through') {
+                        this.style.textDecoration = 'none';
+                } else {
+                         this.style.textDecoration = 'line-through';
+                 }
+            });        
+            
+
+            element.textContent = tekst;
+            lista.appendChild(usun);
+            lista.appendChild(element);
+            pole.value = "";
+            
+        }
+    </script>
+</body>
+</html>

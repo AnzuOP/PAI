@@ -1,0 +1,95 @@
+.container {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%; 
+    grid-template-rows: auto;
+    grid-template-areas:
+    "naglowek naglowek naglowek naglowek naglowek"
+    "lewo glowny glowny glowny prawo"
+    "lewo article1 article2 article3 prawo"
+    "stopka stopka stopka stopka stopka"
+}
+
+
+.header {
+    display: flex;
+    height: 200px;
+    grid-area: naglowek;
+    background-color: blue;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.left{
+    display: flex;
+    height: 400px;
+    grid-area: lewo;
+    background-color: aqua;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    display: flex;
+    height: 400px;
+    grid-area: glowny;
+    background-color: red;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.right{
+    display: flex;
+    width: 400px;
+    height: 400px;
+    grid-area: prawo;
+    background-color: darkgoldenrod;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    display: flex;
+    height: 200px;
+    grid-area: stopka;
+    background-color: green;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.article1{
+    display: flex;
+    height: 300px;
+    width:300px;
+    grid-area: article1;
+    background-color: rgb(255, 0, 234);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.article2{
+    display: flex;
+    height: 300px;
+    width:300px;
+    grid-area: article2;
+    background-color: rgb(255, 217, 0);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.article3{
+    display: flex;
+    height: 300px;
+    width:300px;
+    grid-area: article3;
+    background-color: rgb(0, 255, 115);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
