@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+</head>
+<body>
+    <form method="POST">
+        Imie: <input type="text" id="imie"><br>
+        Nazwisko: <input type="text" id="nazwisko"><br>
+        Email: <input type="text" id="email"><br>
+        <select id="lista">
+            <option value="strona">Strona WWW</option>
+            <option value="sklep">Sklep internetowy</option>
+            <option value="pozycjonowanie">Pozycjonowanie</option>
+        </select>
+        <input type="checkbox" id="regulamin" value="Zatwierdź">
+        <button type="submit" id="send" onclick="send()">Wyślij</button>
+        <p id="komunikat"></p>
+    </form>
+
+    <script>
+        function send(){
+            let imie = document.getElementById("imie");
+            let nazwisko = document.getElementById("nazwisko");
+            let email = document.getElementById("email");
+            let komunikat = document.getElementById("komunikat");
+
+            
+
+
+
+
+
+            usun.onclick = function() {
+                element.remove();
+                usun.remove();
+            };
+
+            element.addEventListener('click', function() {
+                if (this.style.textDecoration === 'line-through') {
+                        this.style.textDecoration = 'none';
+                } else {
+                         this.style.textDecoration = 'line-through';
+                 }
+            });        
+            
+
+            element.textContent = tekst;
+            lista.appendChild(usun);
+            lista.appendChild(element);
+            pole.value = "";
+            
+        }
+    </script>
+</body>
+</html>
